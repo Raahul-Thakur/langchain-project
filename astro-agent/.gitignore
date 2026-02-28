@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+.env
+reports/figures/
+reports/*.md
+reports/metrics.jsonl
+reports/monte_carlo_sweep.csv
+

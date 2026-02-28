@@ -1,0 +1,24 @@
+﻿data:
+  tickers: ["SPY", "QQQ", "TLT", "GLD"]
+  lookback_period: "1y"
+  interval: "1d"
+  cache_dir: "app/data/cache"
+
+news:
+  relevance_keywords:
+    - inflation
+    - federal reserve
+    - rates
+    - treasury
+    - growth
+    - labor
+    - recession
+    - energy
+  max_items: 12
+
+risk:
+  position_size: 1.0
+  transaction_cost: 0.0005
+  slippage: 0.0002
+
+report_dir: "reports"

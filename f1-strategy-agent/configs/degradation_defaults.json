@@ -1,0 +1,18 @@
+{
+  "SOFT": {
+    "pace_offset": -0.25,
+    "linear": 0.065,
+    "quadratic": 0.0006
+  },
+  "MEDIUM": {
+    "pace_offset": 0.0,
+    "linear": 0.048,
+    "quadratic": 0.00045
+  },
+  "HARD": {
+    "pace_offset": 0.22,
+    "linear": 0.036,
+    "quadratic": 0.00035
+  }
+}
+

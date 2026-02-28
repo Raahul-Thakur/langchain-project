@@ -1,0 +1,5 @@
+transaction_id,user_id,timestamp,amount,currency,merchant_id,merchant_category,user_country,transaction_country,user_home_lat,user_home_lon,transaction_lat,transaction_lon,device_trust_score,chargeback_history_count,account_age_days,is_fraud_label
+TXN_SAMPLE_0001,U001,2025-01-01T12:00:00Z,54.2,USD,M1001,grocery,US,US,40.7128,-74.0060,40.7127,-74.0059,0.93,0,900,0
+TXN_SAMPLE_0002,U001,2025-01-01T12:11:00Z,790.5,USD,M1099,electronics,US,US,40.7128,-74.0060,40.7580,-73.9855,0.44,1,900,1
+TXN_SAMPLE_0003,U002,2025-01-02T03:20:00Z,19.9,USD,M1130,utilities,CA,CA,43.6532,-79.3832,43.6532,-79.3832,0.88,0,240,0
+TXN_SAMPLE_0004,U003,2025-01-02T06:40:00Z,1330.0,USD,M1200,digital_goods,US,IN,34.0522,-118.2437,28.6139,77.2090,0.21,3,34,1
